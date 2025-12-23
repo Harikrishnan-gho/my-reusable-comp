@@ -3,5 +3,31 @@
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
+    "my-reusable-comp": {
+      "projectType": "library",
+      "root": "projects/my-reusable-comp",
+      "sourceRoot": "projects/my-reusable-comp/src",
+      "prefix": "lib",
+      "architect": {
+        "build": {
+          "builder": "@angular/build:ng-packagr",
+          "configurations": {
+            "production": {
+              "tsConfig": "projects/my-reusable-comp/tsconfig.lib.prod.json"
+            },
+            "development": {
+              "tsConfig": "projects/my-reusable-comp/tsconfig.lib.json"
+            }
+          },
+          "defaultConfiguration": "production"
+        },
+        "test": {
+          "builder": "@angular/build:karma",
+          "options": {
+            "tsConfig": "projects/my-reusable-comp/tsconfig.spec.json"
+          }
+        }
+      }
+    }
   }
 }

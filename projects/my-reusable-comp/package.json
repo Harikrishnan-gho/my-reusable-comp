@@ -1,0 +1,45 @@
+{
+  "name": "@harikrishnan/my-reusable-comp",
+  "version": "0.0.1",
+  "description": "Reusable Angular UI components",
+  "author": "Harikrishnan",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Harikrishnan-gho/my-reusable-comp"
+  },
+  "keywords": [
+    "angular",
+    "angular-library",
+    "ui-components",
+    "reusable-components"
+  ],
+  "peerDependencies": {
+    "@angular/common": ">=16.0.0 <21.0.0",
+    "@angular/core": ">=16.0.0 <21.0.0"
+  },
+  "dependencies": {
+    "tslib": "^2.3.0"
+  },
+  "sideEffects": false,
+  "main": "./fesm2022/my-reusable-comp.mjs",
+  "module": "./esm2022/my-reusable-comp.mjs",
+  "types": "./public-api.d.ts",
+  "exports": {
+    ".": {
+      "types": "./public-api.d.ts",
+      "import": "./esm2022/my-reusable-comp.mjs",
+      "default": "./fesm2022/my-reusable-comp.mjs"
+    }
+  },
+  "files": [
+    "fesm2022",
+    "esm2022",
+    "public-api.d.ts",
+    "package.json",
+    "README.md"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}
